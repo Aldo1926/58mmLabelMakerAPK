@@ -1,0 +1,7 @@
+{
+  "appId": "it.label58.app",
+  "appName": "58mm LabelMaker",
+  "webDir": "www",
+  "server": { "androidScheme": "https" },
+  "android": { "allowMixedContent": false }
+}
